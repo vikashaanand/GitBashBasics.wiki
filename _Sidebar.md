@@ -4,7 +4,7 @@
 
 **More info**
 
-* [Click Here] (https://github.com/vikashaanand/GitBashBasics/wiki/Second-Page)
-* [Click Here] (https://github.com/vikashaanand/GitBashBasics/wiki/Second-Page)
+* [Home](https://github.com/vikashaanand/GitBashBasics/wiki/Second-Page)
+* [Click Here] ()
 * [Click Here] (https://github.com/vikashaanand/GitBashBasics/wiki/Second-Page)
 * [Click Here] (https://github.com/vikashaanand/GitBashBasics/wiki/Second-Page)
